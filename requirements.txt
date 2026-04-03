@@ -1,0 +1,10 @@
+fastapi==0.103.2
+uvicorn==0.23.2
+python-multipart==0.0.6
+opencv-python==4.8.1.78
+torch
+torchvision
+ultralytics==8.0.200
+scikit-learn
+numpy
+psutil
